@@ -6,8 +6,8 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const links = [
   ["Portfolio", "/#portfolio"],
-  ["Services", "/services"],
-  ["The studio", "/#about"],
+  ["Services", "/#services"],
+  ["Featured work", "/#featured-work"],
 ] as const;
 
 export default function Header() {
@@ -66,7 +66,7 @@ export default function Header() {
         id="mobile-navigation"
         aria-label="Mobile navigation"
         hidden={!isMenuOpen}
-        className="border-t border-[#deddd5] bg-[#f7f5f1] px-6 pb-6 md:hidden"
+        className="max-h-[calc(100svh-76px)] overflow-y-auto overscroll-contain border-t border-[#deddd5] bg-[#f7f5f1] px-6 pb-6 md:hidden"
       >
         {links.map(([label, href]) => (
           <Link

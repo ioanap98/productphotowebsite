@@ -24,31 +24,26 @@ export default function AboutSection() {
             </p>
           </video>
           <p className="px-4 py-3 text-xs text-[#66675f]">
-            Behind the scenes · A closer look at the studio
+            Lighting, styling and the shoot in progress
           </p>
         </div>
         <div>
           <p className="eyebrow mb-4 text-[#66675f]">04 / The studio</p>
-          <h2 className="section-title">
-            An eye for detail.
-            <br />A feel for your brand.
-          </h2>
+          <h2 className="section-title">The creative behind the camera.</h2>
           <p className="copy mt-6">
-            Epitome Creatives is an independent, home-based UK studio creating product
-            photography and content for beauty, wellness and lifestyle brands.
+            I’m Ioana, the photographer and creative behind Epitome Creatives, an
+            independent UK studio specialising in product photography, video
+            and stop motion for beauty, wellness and food brands. My work
+            combines considered lighting, styling and composition to highlight
+            each product’s character, texture and detail.
           </p>
           <p className="copy mt-4">
-            Built on more than ten years of passion for photography and a
-            background in engineering, the studio brings a precise, thoughtful
-            approach to light, texture and composition.
+            With a background in engineering and a longstanding interest in
+            photography, I bring both technical precision and creative
+            curiosity to each project. From the initial concept to the final
+            edit, I focus on producing a consistent collection of imagery
+            that reflects the brand and its intended use.
           </p>
-          <p className="copy mt-4">
-            Every project starts with your product and a clear visual direction.
-            The aim is a cohesive collection that feels unmistakably yours.
-          </p>
-          <a href="#contact" className="text-link mt-6">
-            Let’s talk about your brand <span aria-hidden="true">↗</span>
-          </a>
         </div>
       </div>
     </section>

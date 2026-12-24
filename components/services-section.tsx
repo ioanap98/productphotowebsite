@@ -2,23 +2,19 @@ import Link from "next/link";
 const services = [
   [
     "Product photography",
-    "Considered light, colour and composition for websites, product launches and campaigns. From clean hero shots to macro detail and texture.",
-    "Hero imagery / E-commerce / Macro & detail",
+    "Hero shots, e-commerce imagery and macro details.",
   ],
   [
     "Short-form video",
-    "Product stories made for Reels, TikTok and paid social. Show the texture, movement and moments a still image cannot.",
-    "Vertical video / Product-in-use / Social content",
+    "Product films for Reels, TikTok and paid social.",
   ],
   [
     "Stop-motion",
-    "Playful, carefully crafted product animations that bring character to your social feed and campaign creative.",
-    "Product animation / Social loops / Launch content",
+    "Playful product animations for launches and social feeds.",
   ],
   [
     "Creative campaigns",
-    "One visual direction, a complete collection of content. Photography, lifestyle scenes and motion designed to work together.",
-    "Creative direction / Lifestyle / Photo & video",
+    "A coordinated collection of photographs and films for your launch.",
   ],
 ];
 export default function ServicesSection() {
@@ -33,15 +29,14 @@ export default function ServicesSection() {
             to every detail.
           </h2>
           <p className="copy mt-6 max-w-sm">
-            A single product or a complete collection. Content shaped around
-            your brand, your launch and the places it needs to be seen.
+            Choose a single service or combine stills and motion.
           </p>
-          <Link href="/services" className="text-link mt-6">
-            Explore photography & video services <span aria-hidden="true">↗</span>
+          <Link href="/#contact" className="text-link mt-6">
+            Discuss your shoot <span aria-hidden="true">↗</span>
           </Link>
         </div>
         <div>
-          {services.map(([title, description, detail], index) => (
+          {services.map(([title, description], index) => (
             <article
               key={title}
               className="grid grid-cols-[28px_1fr] gap-4 border-t border-[#c9c9bf] py-7 first:pt-0 first:border-t-0"
@@ -52,9 +47,6 @@ export default function ServicesSection() {
                   {title}
                 </h3>
                 <p className="copy mt-3">{description}</p>
-                <p className="mt-4 text-[10px] uppercase tracking-[.12em] text-[#66675f]">
-                  {detail}
-                </p>
               </div>
             </article>
           ))}

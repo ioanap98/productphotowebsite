@@ -60,12 +60,10 @@ export default function ContactSection() {
             worth noticing.
           </h2>
           <p className="copy mt-6 max-w-sm">
-            Tell us what you’re creating. We’ll shape a shoot around your brand,
-            your goals and the content you need.
+            Share your products, the content you need and your preferred deadline.
           </p>
           <p className="copy mt-4 max-w-sm text-sm">
-            Every project is quoted individually, with creative direction,
-            deliverables and intended usage agreed before the shoot.
+            Each quote covers the agreed deliverables and usage.
           </p>
           <div className="mt-10 border-t border-[#d8d7d0] pt-6">
             <p className="eyebrow mb-3 text-[#66675f]">

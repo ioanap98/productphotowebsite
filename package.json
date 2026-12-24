@@ -8,8 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "postbuild": "next-sitemap",
-    "predev": "node scripts/prepare-hero-images.mjs && node scripts/prepare-portfolio-videos.mjs",
-    "prebuild": "node scripts/prepare-hero-images.mjs && node scripts/prepare-portfolio-videos.mjs",
+    "predev": "node scripts/prepare-hero-images.mjs && node scripts/prepare-portfolio-videos.mjs && node scripts/prepare-featured-media.mjs",
+    "prebuild": "node scripts/prepare-hero-images.mjs && node scripts/prepare-portfolio-videos.mjs && node scripts/prepare-featured-media.mjs",
     "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {

@@ -5,7 +5,6 @@ import HeroSection from "@/components/ui/hero";
 import PortfolioGrid from "@/components/portfolio-section";
 import ServicesSection from "@/components/services-section";
 import AboutSection from "@/components/about-section";
-import WhyChooseUsSection from "@/components/testimonials-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 import FeaturedWork from "@/components/featured-work";
@@ -74,7 +73,6 @@ export default async function HomePage() {
         <ServicesSection />
         <FeaturedWork />
         <AboutSection />
-        <WhyChooseUsSection />
         <ProcessSection />
         <ContactSection />
       </main>

@@ -77,7 +77,7 @@ function HeroSlideshow({
     <section
       id="hero"
       aria-label="Product photography and creative content"
-      className="relative isolate min-h-[620px] overflow-hidden bg-[#777068] md:min-h-[660px]"
+      className="relative isolate min-h-[min(600px,calc(100svh-76px))] overflow-hidden bg-[#777068] md:min-h-[660px]"
       style={{ height: "calc(100svh - 76px)", maxHeight: 940 }}
     >
       {/* Slides */}
@@ -139,37 +139,29 @@ function HeroSlideshow({
       </div>
 
       <div className="hero-shade absolute inset-0" aria-hidden="true" />
-      <div className="hero-content site-wrap relative z-10 flex h-full min-h-[620px] items-end pb-24 pt-28 text-white md:min-h-[660px] md:items-center md:py-20">
+      <div className="hero-content site-wrap relative z-10 flex h-full min-h-[min(600px,calc(100svh-76px))] items-end pb-24 pt-12 text-white md:min-h-[660px] md:items-center md:py-20">
         <div className="max-w-[720px]">
-          <p className="eyebrow mb-5 text-white/90">
-            Beauty · Wellness · Lifestyle
-          </p>
-          <h1 className="max-w-[680px] text-[clamp(2.6rem,5.8vw,5.5rem)] font-normal leading-[1.02] tracking-[-.05em]">
-            Product photography.
+          <h1 className="max-w-[680px] text-[clamp(2.25rem,5.8vw,5.5rem)] font-normal leading-[1.02] tracking-[-.05em]">
+            Your products.
             <br />
-            Made to be
-            <br className="hidden md:block" /> remembered.
+            Beautifully seen.
           </h1>
           <p className="hero-support mt-6 max-w-[430px] text-[15px] leading-relaxed text-white/90 sm:text-base">
-            Premium product photography, short-form video and creative campaigns
-            for brands with a point of view.
+            Product photography, video and stop motion for beauty, wellness and food brands.
           </p>
-          <div className="hero-actions mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
+          <div className="hero-actions mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 sm:mt-8">
             <Link href="#contact" className="studio-button studio-button-light">
-              Enquire About a Shoot{" "}
+              Let’s talk{" "}
               <ArrowUpRight size={17} aria-hidden="true" />
             </Link>
             <Link href="#portfolio" className="text-link">
-              View the portfolio <span aria-hidden="true">↓</span>
+              View work <span aria-hidden="true">↓</span>
             </Link>
           </div>
         </div>
       </div>
       <div className="absolute inset-x-0 bottom-6 z-10 text-white">
-        <div className="site-wrap flex items-center justify-between gap-4">
-          <p className="text-[9px] uppercase tracking-[.12em] text-white/85 sm:eyebrow">
-            Independent studio · UK-based
-          </p>
+        <div className="site-wrap flex items-center justify-end gap-4">
           {slideCount > 1 && !reducedMotion && (
             <button
               type="button"

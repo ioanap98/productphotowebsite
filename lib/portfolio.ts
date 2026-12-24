@@ -3,8 +3,9 @@ import media from "@/.generated/portfolio.json";
 export type PortfolioCategory =
   | "Beauty & skincare"
   | "Wellness & supplements"
-  | "Lifestyle"
-  | "Video & motion"
+  | "Food"
+  | "Videos"
+  | "Stop motion"
   | "More work";
 export type PortfolioMedia = {
   kind: "image" | "video";
@@ -19,42 +20,42 @@ const descriptions: Record<string, [string, string, PortfolioCategory]> = {
   "2.PNG": [
     "A playful balance",
     "Four jars of chickpea and hazelnut spreads balanced against peach",
-    "Lifestyle",
+    "Food",
   ],
   "3 copy.PNG": [
     "The full collection",
     "Hand arranging colourful spread jars against peach",
-    "Lifestyle",
+    "Food",
   ],
   "4.PNG": [
     "Crunch & texture",
     "Spoon of crunchy quinoa and hazelnut spread above an open jar",
-    "Lifestyle",
+    "Food",
   ],
   "5 copy.PNG": [
     "Rich in detail",
     "Spoon of roasted chickpea and hazelnut spread above its jar",
-    "Lifestyle",
+    "Food",
   ],
   "6.PNG": [
     "A ribbon of flavour",
     "Cinnamon chickpea spread flowing from a spoon into a jar",
-    "Lifestyle",
+    "Food",
   ],
   "7.PNG": [
     "The perfect pour",
     "Roasted chickpea and espresso spread on a spoon above a jar",
-    "Lifestyle",
+    "Food",
   ],
   "8.PNG": [
     "Four flavours, from above",
     "Flat lay of four open spread jars showing different textures",
-    "Lifestyle",
+    "Food",
   ],
   "9.PNG": [
     "The breakfast moment",
     "Chickpea spread beside a breakfast bowl with fruit",
-    "Lifestyle",
+    "Food",
   ],
   "41332fac-1175-4bad-8991-76a0b7614d0f.JPG": [
     "The supplement story",
@@ -169,22 +170,22 @@ const descriptions: Record<string, [string, string, PortfolioCategory]> = {
   "DSC_5449.mov": [
     "Product film 01",
     "Creative product video by Epitome Creatives",
-    "Video & motion",
+    "Videos",
   ],
   "DSC_5454.mov": [
     "Product film 02",
     "Creative product video by Epitome Creatives",
-    "Video & motion",
+    "Videos",
   ],
   "gif beauty.mp4": [
     "Beauty in motion",
     "One Tribe cleanser product animation on a blush pink set",
-    "Video & motion",
+    "Stop motion",
   ],
   "gif food supplement.mp4": [
     "Supplements in motion",
     "ALI9NED Hi Skin supplement bottle animation on a warm cream set",
-    "Video & motion",
+    "Stop motion",
   ],
   "0.png": [
     "Light & reflection",
@@ -219,7 +220,7 @@ const descriptions: Record<string, [string, string, PortfolioCategory]> = {
   "02A.jpg": [
     "Texture study",
     "Stacked chocolate flapjack pieces on a plinth against coral pink",
-    "Lifestyle",
+    "Food",
   ],
   "03.jpg": [
     "Clean essentials",
@@ -239,7 +240,7 @@ const descriptions: Record<string, [string, string, PortfolioCategory]> = {
   "05A.jpg": [
     "Colour & flavour",
     "Protein flapjack packaging with stacked chocolate pieces against pink",
-    "Lifestyle",
+    "Food",
   ],
   "06.png": [
     "The skincare line-up",
@@ -274,7 +275,7 @@ const descriptions: Record<string, [string, string, PortfolioCategory]> = {
   "14.jpg": [
     "A colourful pair",
     "Protein snack bars stacked on a plinth against a pink background",
-    "Lifestyle",
+    "Food",
   ],
   "15.jpg": [
     "Wellness together",
@@ -314,7 +315,7 @@ const descriptions: Record<string, [string, string, PortfolioCategory]> = {
   "193.png": [
     "A moment of calm",
     "Incense sticks with a delicate trail of smoke against a dark background",
-    "Lifestyle",
+    "More work",
   ],
   "194.png": [
     "Every drop matters",
@@ -334,7 +335,7 @@ const descriptions: Record<string, [string, string, PortfolioCategory]> = {
   "197.png": [
     "Quiet essentials",
     "White fragrance packaging styled with incense sticks",
-    "Lifestyle",
+    "More work",
   ],
   "198.png": [
     "In good company",
@@ -394,7 +395,7 @@ export async function getPortfolioMedia(): Promise<PortfolioMedia[]> {
     const [title, alt, category] = descriptions[filename] || [
       `${kind === "video" ? "Product film" : "Product study"} ${index + 1}`,
       `${kind === "video" ? "Product video" : "Creative product photography"} by Epitome Creatives`,
-      kind === "video" ? "Video & motion" : "More work",
+      kind === "video" ? "Videos" : "More work",
     ];
     return { ...asset, kind, title, alt, category };
   });

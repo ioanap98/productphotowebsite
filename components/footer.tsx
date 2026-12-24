@@ -15,10 +15,10 @@ export default function Footer() {
           aria-label="Footer navigation"
           className="flex flex-wrap gap-x-6 gap-y-3 text-xs"
         >
-          <Link className="py-2 hover:underline" href="/portfolio">
+          <Link className="py-2 hover:underline" href="/#portfolio">
             Portfolio
           </Link>
-          <Link className="py-2 hover:underline" href="/services">
+          <Link className="py-2 hover:underline" href="/#services">
             Services
           </Link>
           <Link className="py-2 hover:underline" href="/#contact">

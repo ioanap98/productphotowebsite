@@ -10,18 +10,12 @@ export default async function PortfolioGrid() {
           <div>
             <p className="eyebrow mb-4 text-[#66675f]">01 / Portfolio</p>
             <h2 className="section-title">
-              A product.
-              <br />A point of view.
+              Selected work.
             </h2>
           </div>
-          <p className="copy max-w-sm">
-            Colour, texture and considered detail. Explore the full collection
-            of photography and films for beauty, wellness and everyday rituals.
-          </p>
         </div>
         <PortfolioGallery
           images={images}
-          headingLevel="h3"
           eagerImages={false}
         />
       </div>
