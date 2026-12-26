@@ -151,7 +151,7 @@ function HeroSlideshow({
           <h1 className="max-w-[680px] text-[clamp(2.25rem,5.8vw,5.5rem)] font-normal leading-[1.02] tracking-[-.05em]">
             Visuals that make
             <br />
-            your brand stand out.
+            <em>your brand</em> stand out.
           </h1>
           <p className="hero-support mt-6 max-w-[430px] text-[15px] leading-relaxed text-white/90 sm:text-base">
             Product photography, video and stop motion for beauty, wellness and food brands.
