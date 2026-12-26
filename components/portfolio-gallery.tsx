@@ -80,10 +80,25 @@ export default function PortfolioGallery({
   eagerImages?: boolean;
 }) {
   const [category, setCategory] = useState("All work");
+  const [shuffledImages, setShuffledImages] = useState(images);
+
+  useEffect(() => {
+    // Shuffle after hydration so the server and initial browser render agree.
+    const frame = requestAnimationFrame(() => {
+      const shuffled = [...images];
+      for (let index = shuffled.length - 1; index > 0; index--) {
+        const randomIndex = Math.floor(Math.random() * (index + 1));
+        [shuffled[index], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[index]];
+      }
+      setShuffledImages(shuffled);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [images]);
+
   const filtered =
     category === "All work"
-      ? images
-      : images.filter((image) => image.category === category);
+      ? shuffledImages
+      : shuffledImages.filter((image) => image.category === category);
   return (
     <>
       <div

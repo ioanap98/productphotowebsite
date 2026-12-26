@@ -253,3 +253,12 @@ section[id] {
     font-size: 2.15rem;
   }
 }
+
+/* Switch photos instantly while the next image loads quietly. */
+.hero-photo {
+  opacity: 0;
+}
+.hero-photo-active {
+  opacity: 1;
+  z-index: 1;
+}
